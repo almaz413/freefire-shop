@@ -1,1 +1,1 @@
-# freefire-shop
+.
